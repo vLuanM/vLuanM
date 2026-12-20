@@ -1,10 +1,14 @@
-<!-- README do perfil do GitHub (repositório público vLuanM/vLuanM). Junto com este arquivo vai o banner.png. -->
-<!-- Os trechos entre [colchetes] são para você completar ou apagar. -->
-
 <p align="center">
   <a href="https://custosobrerodas.com.br">
     <img src="banner.png" alt="Custo Sobre Rodas: quanto custa manter um carro por mês?" width="100%">
   </a>
+</p>
+
+<p align="center">
+  <a href="https://custosobrerodas.com.br"><b>custosobrerodas.com.br</b></a> ·
+  <a href="https://custosobrerodas.com.br/simular">Simulador</a> ·
+  <a href="https://custosobrerodas.com.br/ipva-2027">IPVA 2027</a> ·
+  <a href="https://chromewebstore.google.com/detail/joelbabhehnmhjkefmfpaaiabjghighh">Extensão para o Chrome</a>
 </p>
 
 ## Oi, eu sou o Luan 👋
@@ -13,45 +17,93 @@ Desenvolvedor e criador do **[Custo Sobre Rodas](https://custosobrerodas.com.br)
 
 Sou formado em Tecnologia em Sistemas para Internet pelo Instituto Federal Sul-rio-grandense (IFSul). Tenho interesse em tecnologia, desenvolvimento de sistemas, análise de dados e mercado automotivo, áreas que busco conectar por meio deste projeto.
 
----
+<p align="center">
+  <a href="https://custosobrerodas.com.br">
+    <img src="img/site.webp" alt="O Custo Sobre Rodas no computador e no celular" width="100%">
+  </a>
+</p>
 
-### 🚗 Custo Sobre Rodas
+## 🚗 Custo Sobre Rodas
 
-Quem compra um carro costuma olhar só o preço e a parcela. O resto (combustível, IPVA, seguro, manutenção, licenciamento) aparece depois, todo mês. O site junta tudo numa conta só, com os preços de cada estado.
+Quem compra um carro costuma olhar só o preço e a parcela. O resto (**combustível, IPVA, seguro, manutenção, licenciamento e estacionamento**) aparece depois, todo mês. O site junta tudo numa conta só, com os preços de cada estado e o preço de referência do carro, atualizados sozinhos.
 
-**O que dá para fazer no site:**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💰 Simulador de custo mensal</h3>
+      Escolha o carro e ajuste à sua realidade: estado, quilômetros, idade e combustível. Cada gasto pode sair da conta com um toque, e o resultado vira um link para compartilhar ou um PDF.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 IPVA 2027</h3>
+      A alíquota de cada estado, o desconto à vista, as parcelas e o calendário de vencimento pelo final da placa, estado por estado.
+    </td>
+  </tr>
+  <tr>
+    <td><img src="img/simulador.gif" alt="Simulador: trocando o carro, os quilômetros, o estado e tirando o seguro" width="100%"></td>
+    <td><img src="img/ipva.gif" alt="Calculadora do IPVA 2027: o mesmo carro em vários estados" width="100%"></td>
+  </tr>
+</table>
 
-**Quanto custa o carro**
-- 💰 **Simulador:** escolha o carro e veja o custo por mês (combustível, IPVA, seguro, manutenção e licenciamento) no seu estado, com os seus quilômetros, idade e tipo de combustível. Inclui a simulação do financiamento.
-- 🚙 **Carros zero km:** custo mensal de cada modelo à venda, com seletor de versão, consumo oficial do Inmetro, preço de referência e quanto ele perde de valor ao virar usado
-- 🔧 **Populares usados de 1985 até hoje:** preço de todas as versões ano a ano, custo mensal, ficha técnica e foto de cada geração, histórico de preço e onde o carro já não paga IPVA
-- ⚡ **Elétricos e híbridos:** custo da recarga em casa com a tarifa de energia de cada estado, recarga em carregador público e consumo oficial
-- 📊 **Comparador:** até 3 carros lado a lado, nas mesmas condições, com o custo total em 5 anos e link para compartilhar
-- 📄 **PDF** da simulação e da comparação, para salvar ou imprimir
+### ✨ O que mais dá para fazer
 
-**Quanto de carro cabe no bolso**
-- 🎯 **Valor ideal:** informe o salário e quanto quer gastar por mês e veja o valor máximo de carro que cabe no orçamento
-- 💵 **Carros por custo mensal:** os zero km e usados que cabem em R$ 500, R$ 1.000, R$ 1.500 por mês…
-- 🏷️ **Carros até um valor:** zero km, seminovos e populares até o preço que você escolher
+<table>
+  <tr>
+    <td width="50%" valign="top">🚙 <b>Carros zero km</b><br>Custo de cada modelo à venda, com versões, consumo oficial do Inmetro e quanto o carro perde de valor ao virar usado.</td>
+    <td width="50%" valign="top">🔧 <b>Populares de 1985 até hoje</b><br>Preço de todas as versões ano a ano, custo mensal, histórico de preço e onde o carro já não paga IPVA.</td>
+  </tr>
+  <tr>
+    <td valign="top">📊 <b>Comparador</b><br>Até 3 carros lado a lado, nas mesmas condições, com o custo total em 5 anos.</td>
+    <td valign="top">🎯 <b>Quanto posso pagar</b><br>O valor máximo de carro que cabe no salário, já contando o custo de manter.</td>
+  </tr>
+  <tr>
+    <td valign="top">🚕 <b>Motorista de aplicativo</b><br>Custo por km rodado e quanto faturar por dia na Uber ou na 99, com parcela ou aluguel do carro e INSS.</td>
+    <td valign="top">⚡ <b>Elétricos e híbridos</b><br>Custo da recarga em casa com a tarifa de energia de cada estado e em carregadores públicos.</td>
+  </tr>
+  <tr>
+    <td valign="top">⛽ <b>Combustíveis</b><br>Gasolina, etanol, diesel e GNV no Brasil e em cada estado, toda semana, com histórico desde 2013. E a conta de etanol ou gasolina.</td>
+    <td valign="top">🗺️ <b>Mapa</b><br>Postos de combustível e pontos de recarga de todo o Brasil, com endereço, tipo de tomada e como chegar.</td>
+  </tr>
+  <tr>
+    <td valign="top">📈 <b>Índice e variação de preços</b><br>Quanto custou manter um carro popular em cada mês, e os carros que mais valorizaram e desvalorizaram.</td>
+    <td valign="top">📰 <b>Notícias e guias</b><br>IPVA, combustível, seguro e preço por ano dos usados, com os números do site sempre atualizados.</td>
+  </tr>
+  <tr>
+    <td valign="top">❤️ <b>Meus carros</b><br>Salve simulações e anote os gastos reais de cada carro, sem criar conta.</td>
+    <td valign="top">🙋 <b>Pedir um carro</b><br>Não achou o seu? Peça e ele entra no site.</td>
+  </tr>
+</table>
 
-**Motorista de aplicativo**
-- 🚕 **Calculadora para Uber e 99:** custo por km rodado, quanto faturar por dia para sobrar o que você quer (com parcela ou aluguel do carro e INSS) e link para compartilhar a conta
+### 📸 Telas
 
-**Combustível e IPVA**
-- ⛽ **Preço dos combustíveis:** gasolina, etanol, diesel e GNV no Brasil e em cada estado, atualizado toda semana, com histórico desde 2013 e o custo para rodar 100 km
-- 🌱 **Etanol ou gasolina:** qual compensa no seu estado e quanto você economiza por mês
-- 🆓 **IPVA zero:** até que ano o carro não paga IPVA em cada estado e os benefícios para elétricos e híbridos
-- 🗺️ **Mapa de postos e pontos de recarga** de todo o Brasil, com endereço, tipo de tomada e como chegar
+| Página de cada carro | Comparador |
+|:---:|:---:|
+| <img src="img/carro.webp" alt="Página do Hyundai HB20 com a calculadora"> | <img src="img/comparar.webp" alt="Comparador com três carros"> |
+| **Quanto posso pagar** | **Preço dos combustíveis** |
+| <img src="img/valor-ideal.webp" alt="Quanto posso pagar para um salário de R$ 9.000"> | <img src="img/combustiveis.webp" alt="Gráfico do preço dos combustíveis"> |
+| **Mapa de postos e recarga** | **Calendário do IPVA 2027** |
+| <img src="img/mapa.webp" alt="Mapa de postos e pontos de recarga"> | <img src="img/ipva-calendario.webp" alt="Calendário do IPVA 2027 por estado"> |
 
-**Preços e tendências**
-- 📈 **Índice Custo Sobre Rodas:** quanto custou manter um carro popular em cada mês
-- 📉 **Variação de preços:** os usados que mais perderam e mais seguraram o valor e os zero km que mais subiram, mês a mês
-- 📰 **Notícias e guias:** IPVA, combustível, seguro, revisão, carros para aplicativo e preço por ano dos usados, com os números do site sempre atualizados
+### 🧩 Extensão para o navegador
 
-**Do seu jeito**
-- ❤️ **Meus carros:** salve simulações e anote os gastos reais de cada carro 
-- 🙋 **Pedir um carro:** não achou o seu? Peça e ele entra no site
-- **De onde vêm os números:** preços de mercado de referência, ANP (combustíveis), Inmetro (consumo), ANEEL (energia) e as secretarias da fazenda de cada estado (IPVA).
+<img src="img/extensao.webp" alt="Painel da extensão num anúncio de carro" width="260" align="right">
+
+Um clique no anúncio da **OLX, Webmotors ou Mercado Livre** e a extensão mostra quanto aquele carro custa por mês: combustível, IPVA, seguro e manutenção. O botão "Ver a conta completa" leva direto ao simulador.
+
+Grátis, para Chrome, Edge e Opera.
+
+<a href="https://chromewebstore.google.com/detail/joelbabhehnmhjkefmfpaaiabjghighh"><img src="https://img.shields.io/badge/Chrome_Web_Store-Instalar_grátis-0F6B4F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Instalar na Chrome Web Store"></a>
+
+<br clear="right">
+
+### 🔄 De onde vêm os números
+
+| Dado | Fonte | Atualização |
+|---|---|---|
+| ⛽ Combustível | ANP | toda semana |
+| 🚗 Preço dos carros | preço de mercado de referência | todo mês |
+| 📏 Consumo | Inmetro (Programa Brasileiro de Etiquetagem Veicular) | a cada nova tabela |
+| 🔌 Energia | ANEEL (tarifas de cada distribuidora) | a cada reajuste |
+| 🧾 IPVA e licenciamento | secretarias da fazenda dos 27 estados | a cada ano e a cada mudança |
 
 ---
 
