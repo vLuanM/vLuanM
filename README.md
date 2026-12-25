@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://custosobrerodas.com.br">
-    <img src="banner.png" alt="Custo Sobre Rodas: quanto custa manter um carro por mês?" width="100%">
+    <img src="banner.png" alt="Custo Sobre Rodas: quanto custa manter um carro por mês? Um Hyundai HB20 em São Paulo custa R$ 1.320 por mês" width="100%">
   </a>
 </p>
 
@@ -19,7 +19,7 @@ Sou formado em Tecnologia em Sistemas para Internet pelo Instituto Federal Sul-r
 
 <p align="center">
   <a href="https://custosobrerodas.com.br">
-    <img src="img/site.webp" alt="O Custo Sobre Rodas no computador e no celular" width="100%">
+    <img src="img/site.webp" alt="A página inicial do Custo Sobre Rodas no computador e o simulador no celular" width="100%">
   </a>
 </p>
 
@@ -31,16 +31,16 @@ Quem compra um carro costuma olhar só o preço e a parcela. O resto (**combust�
   <tr>
     <td width="50%" valign="top">
       <h3>💰 Simulador de custo mensal</h3>
-      Escolha o carro e ajuste à sua realidade: estado, quilômetros, idade e combustível. Cada gasto pode sair da conta com um toque, e o resultado vira um link para compartilhar ou um PDF.
+      O ano inteiro, mês a mês: quando cai o IPVA, a revisão e o licenciamento, e quanto guardar por mês para eles. Ajuste o carro, o estado, os quilômetros, a idade e o combustível, e leve o resultado num link ou em PDF.
     </td>
     <td width="50%" valign="top">
       <h3>🧾 IPVA 2027</h3>
-      A alíquota de cada estado, o desconto à vista, as parcelas e o calendário de vencimento pelo final da placa, estado por estado.
+      Toque no final da placa e veja o dia em que vence, o valor à vista e o parcelado, no seu carro e no seu estado. E os 27 estados numa lista só, por data.
     </td>
   </tr>
   <tr>
-    <td><img src="img/simulador.gif" alt="Simulador: trocando o carro, os quilômetros, o estado e tirando o seguro" width="100%"></td>
-    <td><img src="img/ipva.gif" alt="Calculadora do IPVA 2027: o mesmo carro em vários estados" width="100%"></td>
+    <td><img src="img/simulador.gif" alt="Simulador: tocando num mês, dividindo o IPVA e trocando o carro, os quilômetros e o estado" width="100%"></td>
+    <td><img src="img/ipva.gif" alt="IPVA 2027: escolhendo o final da placa e vendo o mesmo carro em vários estados" width="100%"></td>
   </tr>
 </table>
 
@@ -53,7 +53,7 @@ Quem compra um carro costuma olhar só o preço e a parcela. O resto (**combust�
   </tr>
   <tr>
     <td valign="top">📊 <b>Comparador</b><br>Até 3 carros lado a lado, nas mesmas condições, com o custo total em 5 anos.</td>
-    <td valign="top">🎯 <b>Quanto posso pagar</b><br>O valor máximo de carro que cabe no salário, já contando o custo de manter.</td>
+    <td valign="top">🎯 <b>Valor Ideal</b><br>Os carros que cabem no seu salário, numa régua, já contando o custo de manter.</td>
   </tr>
   <tr>
     <td valign="top">🚕 <b>Motorista de aplicativo</b><br>Custo por km rodado e quanto faturar por dia na Uber ou na 99, com parcela ou aluguel do carro e INSS.</td>
@@ -64,7 +64,7 @@ Quem compra um carro costuma olhar só o preço e a parcela. O resto (**combust�
     <td valign="top">🗺️ <b>Mapa</b><br>Postos de combustível e pontos de recarga de todo o Brasil, com endereço, tipo de tomada e como chegar.</td>
   </tr>
   <tr>
-    <td valign="top">📈 <b>Índice e variação de preços</b><br>Quanto custou manter um carro popular em cada mês, e os carros que mais valorizaram e desvalorizaram.</td>
+    <td valign="top">📈 <b>Índice e variação de preços</b><br>Quanto custa manter um carro em cada estado, no mapa, e quanto mudou o preço do seu carro.</td>
     <td valign="top">📰 <b>Notícias e guias</b><br>IPVA, combustível, seguro e preço por ano dos usados, com os números do site sempre atualizados.</td>
   </tr>
   <tr>
@@ -75,13 +75,21 @@ Quem compra um carro costuma olhar só o preço e a parcela. O resto (**combust�
 
 ### 📸 Telas
 
+Toque numa tela para abrir a página no site.
+
 | Página de cada carro | Comparador |
 |:---:|:---:|
-| <img src="img/carro.webp" alt="Página do Hyundai HB20 com a calculadora"> | <img src="img/comparar.webp" alt="Comparador com três carros"> |
-| **Quanto posso pagar** | **Preço dos combustíveis** |
-| <img src="img/valor-ideal.webp" alt="Quanto posso pagar para um salário de R$ 9.000"> | <img src="img/combustiveis.webp" alt="Gráfico do preço dos combustíveis"> |
-| **Mapa de postos e recarga** | **Calendário do IPVA 2027** |
-| <img src="img/mapa.webp" alt="Mapa de postos e pontos de recarga"> | <img src="img/ipva-calendario.webp" alt="Calendário do IPVA 2027 por estado"> |
+| <a href="https://custosobrerodas.com.br/carros/hyundai-hb20"><img src="img/carro.webp" alt="Página do Hyundai HB20 com o preço ano a ano e para onde vai o dinheiro"></a> | <a href="https://custosobrerodas.com.br/comparar"><img src="img/comparar.webp" alt="Comparador com Hyundai HB20, Chevrolet Onix e Fiat Argo"></a> |
+| **Valor Ideal** | **Motorista de aplicativo** |
+| <a href="https://custosobrerodas.com.br/valor-ideal"><img src="img/valor-ideal.webp" alt="Valor Ideal: a régua com os carros que cabem no salário"></a> | <a href="https://custosobrerodas.com.br/motorista-de-aplicativo"><img src="img/motorista.webp" alt="Motorista de aplicativo: quanto faturar por dia"></a> |
+| **Etanol ou gasolina** | **Variação de preços** |
+| <a href="https://custosobrerodas.com.br/etanol-ou-gasolina"><img src="img/etanol.webp" alt="Etanol ou gasolina: a placa do posto e quantos km cada um rende"></a> | <a href="https://custosobrerodas.com.br/variacao-precos"><img src="img/variacao.webp" alt="Variação de preços: quanto mudou o preço do Chevrolet Onix 2020"></a> |
+| **Índice Custo Sobre Rodas** | **Quem não paga IPVA** |
+| <a href="https://custosobrerodas.com.br/indice"><img src="img/indice.webp" alt="Índice: o custo de manter um carro em cada estado, no mapa"></a> | <a href="https://custosobrerodas.com.br/ipva-zero"><img src="img/ipva-zero.webp" alt="Quem não paga IPVA em 2027: o mapa dos estados pelo ano do carro"></a> |
+| **Carros usados** | **Notícias e guias** |
+| <a href="https://custosobrerodas.com.br/usados"><img src="img/usados.webp" alt="Lista de carros usados com preço e custo por mês"></a> | <a href="https://custosobrerodas.com.br/artigos"><img src="img/noticias.webp" alt="Página de notícias"></a> |
+| **Preço dos combustíveis** | **Mapa de postos e recarga** |
+| <a href="https://custosobrerodas.com.br/combustiveis"><img src="img/combustiveis.webp" alt="Gráfico do preço da gasolina, do etanol, do diesel e do GNV"></a> | <a href="https://custosobrerodas.com.br/mapa"><img src="img/mapa.webp" alt="Mapa de postos de combustível e pontos de recarga"></a> |
 
 ### 🧩 Extensão para o navegador
 
